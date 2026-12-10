@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://movies5.entoryx.bond/sitemap.xml
